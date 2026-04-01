@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --reseda: #6B7C5C;
+  --nyanza: #E8F5E2;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #E8F5E2;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Bounding box canvas overlay */
+.video-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.video-wrapper canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Smooth confidence bar animation */
+.confidence-bar {
+  transition: width 0.3s ease;
+}
+
+/* Pulse animation for live indicator */
+@keyframes pulse-green {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.live-dot {
+  animation: pulse-green 1.5s ease-in-out infinite;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #6B7C5C;
+  border-radius: 3px;
+}
